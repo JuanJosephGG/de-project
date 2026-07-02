@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Docker
+.docker/
+
+# AWS & Environment Variables
+.env
+.aws/
+credentials.json
+
+# IDEs
+.vscode/
+.idea/
+
+# Challenge specific
+*.avro
+*.csv
